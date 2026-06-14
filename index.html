@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOP 10 DC CHARACTERS</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+
+            background-image: url("background.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 20px 0;
+            color: white;
+            text-shadow: 0 2px 10px black;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(5, 300px);
+            gap: 20px;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .card {
+            width: 300px;
+            overflow: hidden;
+            background: rgba(0,0,0,0.2);
+            backdrop-filter: blur(1px);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 320px;
+            object-fit: contain;
+            background: rgba(0, 0, 0, 0.3);
+            display: block;
+        }
+
+        .desc {
+            padding: 10px;
+            background: rgba(0, 0, 0, 0.7);
+        }
+
+        h2, h3 {
+            text-align: center;
+            margin: 3%
+            
+        
+        }
+
+        p {
+    text-align: center;
+    margin: 2;
+    font-size: 13px;
+    line-height: 1.3;
+
+    }
+
+    </style>
+</head>
+
+<body>
+
+<h1>TOP 10 BEST DC CHARACTERS</h1>
+
+<div class="container">
+
+    <div class="card">
+        <img src="superman.jpg" alt="Superman">
+        <div class="desc">
+            <h3>Superman</h3>
+            <p>The Man of Steel and one of the greatest heroes in DC.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="batman.jpg" alt="Batman">
+        <div class="desc">
+            <h3>Batman</h3>
+            <p>The Dark Knight of Gotham City.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="flash.jpg" alt="Flash">
+        <div class="desc">
+            <h3>The Flash</h3>
+            <p>The fastest man alive powered by the Speed Force.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="lucifer.jpg" alt="Lucifer">
+        <div class="desc">
+            <h3>Lucifer Morningstar</h3>
+            <p>A cosmic being and former ruler of Hell.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="michael.jpg" alt="Michael">
+        <div class="desc">
+            <h3>Michael Demiurgos</h3>
+            <p>An archangel with the power of creation.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="docmanhattn.jpg" alt="Doctor Manhattan">
+        <div class="desc">
+            <h3>Doctor Manhattan</h3>
+            <p>A god-like being controlling matter and time.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="antimonitor.jpg" alt="Anti-Monitor">
+        <div class="desc">
+            <h3>Anti-Monitor</h3>
+            <p>A multiverse-destroying cosmic entity.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="trigon.jpg" alt="Trigon">
+        <div class="desc">
+            <h3>Trigon</h3>
+            <p>A powerful demon lord and father of Raven.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="the presence.jpg" alt="The Presence">
+        <div class="desc">
+            <h3>The Presence</h3>
+            <p>The supreme being of the DC Multiverse.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="John Constantine.jpg" alt="John Constantine">
+        <div class="desc">
+            <h3>John Constantine</h3>
+            <p>A master occult detective who deals with magic and demons.</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
